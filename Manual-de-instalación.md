@@ -1,0 +1,1 @@
+Para comenzar a jugar, tan solo tienes que abrir el archivo ajedrez.jar, que se encuentra en la carpeta jars.
