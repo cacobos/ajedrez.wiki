@@ -1,4 +1,4 @@
-# Buscaminas de Carlos Cobos Rábano  
+# Ajedrez de Carlos Cobos Rábano  
 
 **Fecha: 29/01/20120**  
 **Curso: 2º DAM**  
